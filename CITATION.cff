@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Code for: Optimal sampling for least-squares approximation under heteroscedastic noise"
+authors:
+  - family-names: Awawdeh
+    given-names: Fadi
+    affiliation: "Department of Mathematics, Faculty of Science, The Hashemite University, Zarqa, Jordan"
+    email: awawadeh@hu.edu.jo
+license: MIT
+date-released: 2026-12-16
+preferred-citation:
+  type: article
+  title: "Optimal sampling for least-squares approximation under heteroscedastic noise"
+  authors:
+    - family-names: Awawdeh
+      given-names: Fadi
+  journal: "SIAM/ASA Journal on Uncertainty Quantification"
+  status: submitted
+  year: 2026
